@@ -1,13 +1,11 @@
-Host a next js blog on RPi via a tunnelling server in DigitalOcean
+# Host a blog (built using some framework like Nextjs) on RPi via a tunnelling server in a public cloud (like DigitalOcean)
 
-Steps
-
-Phase 0:
+## Phase 0:
 - First test an end-2-end setup locally for a Next js blog (static prod build)
     - Caddy -> Tunneling server -> Tunnelling client -> Next js blog
 - If all good, proceed to next phase.
 
-Phase 1:
+## Phase 1:
 - Register a dns name in Namecheap 
 - Keep Next js blog static-prod build ready
 
@@ -48,7 +46,7 @@ Phase 1:
 
 - Test the blog via Caddy and with https / domain 
 
-Phase 2:
+## Phase 2:
 - Setup Droplet to run tunnelling server
     - Install python3.8
         - apt install python3.8
@@ -69,7 +67,7 @@ Phase 2:
 - Install Caddy on laptop (if not already done)
 - Run the Next js blog (via Caddy) on laptop behind tunnelling client.
 
-Phase 3:
+## Phase 3:
 - Copy static blog content to /home/pi/blog on RPi
 - Install Caddy on RPi (if not already done)
     - https://caddyserver.com/docs/install#debian-ubuntu-raspbian 
@@ -87,7 +85,7 @@ Phase 3:
     - Run the Next js blog (via Caddy) on RPi behind tunnelling client.
 - Test the blog via the domain and it should tunnel to the blog hosted (via Caddy) on the RPi.
 
-Reference:
+## Reference:
 https://www.digitalocean.com/community/tutorials/how-to-host-a-website-with-caddy-on-ubuntu-18-04 
 
 Setup automatic updates for Droplet
