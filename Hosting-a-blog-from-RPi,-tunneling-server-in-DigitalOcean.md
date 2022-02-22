@@ -11,6 +11,7 @@ This article explains how to host a blog (built using some framework like Next.j
 
 - Of the various cloud providers tried so far, Digital Ocean’s Droplets are the simplest to get started with in terms of running your own Linux server in the cloud.
     - Create a Digital Ocean account via the referral link here :) - https://m.do.co/c/fef7c3e26d69
+- Please refer to other pages in this wiki for suggestions with other clouds like Google Cloud.
  
 - Create a Caddy Droplet within the same
     - https://marketplace.digitalocean.com/apps/caddy
